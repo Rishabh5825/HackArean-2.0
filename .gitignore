@@ -1,0 +1,8 @@
+mimic-iv-clinical-database-demo-2.2/
+scratch_*.py
+scratch_*.txt
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+*.pyc
